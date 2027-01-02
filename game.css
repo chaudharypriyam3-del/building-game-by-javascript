@@ -57,6 +57,29 @@ img {
     padding:1rem;
     border-radius:1rem;
 }
+body {
+    margin: 0;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* Tablets */
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    button {
+        font-size: 16px;
+        padding: 12px 18px;
+    }
+}
+
 @media screen and (max-width: 480px) {
 
     body {
